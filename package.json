@@ -1,0 +1,11 @@
+{
+  "name": "filemanager",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bun run --filter server dev",
+    "dev:web": "bun run --filter web dev",
+    "dev:all": "bun run --filter '*' dev",
+    "build": "bun run --filter '*' build"
+  }
+}
